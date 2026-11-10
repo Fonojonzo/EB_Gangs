@@ -1347,7 +1347,7 @@ local Gangs = {
 
 
 	[32352281] = {   -- [Dono ID: 2515682546 ] (HP AUMENTADO) / MAX 10 / 1 buff susanoo / ['FireKick'] = 0 pediu pra tirar atrapalhando / 
-		Nome = "Qako 초",
+		Nome = "Trupe Fantasma",
 		Dono = 2515682546,
 		Vida = 3000,
 		Itens = {['Dash'] = 0,['SusanooSlap'] = {Knockback = 65,Color = {0,0,0}},['Raio'] = 0,['Rinnegan_Push'] = 0,['YinYang'] = 0,['Colateral'] = 0,['FP_Thunder'] = 0},
