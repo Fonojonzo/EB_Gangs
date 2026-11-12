@@ -429,7 +429,7 @@ local Gangs = {
 		},
 	},----------------------------------- Gang ---------------------------------------------
 
-	[0] = { -- [Dono ID: 2999322831] slot 10(HP AUMENTADO) 35000398 excesso tabela 20 e gang invisivel
+	[35000398] = { -- [Dono ID: 2999322831] slot 10(HP AUMENTADO)  excesso tabela 20 e gang invisivel
 		Nome = "King's Of Heavens",
 		Dono = 2999322831,
 		Vida = 1000,
