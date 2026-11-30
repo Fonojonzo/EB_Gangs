@@ -106,7 +106,7 @@ local Gangs = {
 		},
 	},----------------------------------- Gang ---------------------------------------------
 
-	[110195232] = {   -- [Dono ID:239558369 ] slot 15 (HP AUMENTADO)
+	[0] = {   -- [Dono ID:239558369 ] slot 15 (HP AUMENTADO) 110195232 vendendo sem falar cmg
 		Nome = 'Heiwa',
 		Dono = 9774128883,
 		Vida = 2000,
