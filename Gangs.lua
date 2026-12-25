@@ -106,18 +106,7 @@ local Gangs = {
 		},
 	},----------------------------------- Gang ---------------------------------------------
 
-	[0] = {   -- [Dono ID:239558369 ] slot 15 (HP AUMENTADO) 110195232 vendendo sem falar cmg
-		Nome = 'Heiwa',
-		Dono = 9774128883,
-		Vida = 2000,
-		Itens = {['SocoEletrico'] = 0,['TacoLucille'] = {255,254,100},['CrowDash'] = 0,['FireKick'] = 0,['DoubleJump'] = 255,['Raio'] = {255, 254, 100},['YinYang'] = 0,['SusanooSlap'] = 0,['Rinnegan_Push'] = {Size = 75,Color = {255,0,0},Button = 'R'},['Hinokami_1'] = 0,['CorteDiabolico'] = 0,['YinColateral'] = 0,['MinatoKunai'] = 0},
-		Roupa = {Tier = 95,Shirt = 0,Pants = 0},
-		Cor = {
-			Nome = 	  {Letra = {0, 0, 0},Borda = {255, 255, 255}},
-			Patente = {Letra = {0, 0, 0},Borda = {255, 255, 255}},
-			Team =    {Letra = {0, 0, 0},Borda = {255,255,0}},
-		},
-	},----------------------------------- Gang ---------------------------------------------
+
 
 
 	[33386384] = {   -- [Dono ID:2948781812 ] slot 15 (HP AUMENTADO)
@@ -1764,6 +1753,33 @@ local Gangs = {
 			Nome = 	  {Letra = {136, 8, 8},      		  Borda = {255, 255, 255} },
 			Patente = {Letra = {255, 192, 203},        	  Borda = {255, 255, 255}},
 			Team =    {Letra = {255, 255, 255},  	 	  Borda = {255, 192, 203}},
+		},
+	},----------------------------------- Gang ---------------------------------------------
+
+	[35898963] = {  -- 5347519350 dono /
+		Nome = "Anbu",
+		Dono = 5347519350,
+		Vida = 1000,
+		Itens = {['SwordSlash'] = 0,['ImpulsoSombrio'] = 0,['Raio'] = 0,['Hinokami'] = 0,['DoubleJump'] = 0,['Rinnegan_Push'] = {Size = 65,Color = {255,0,0},['YinColateral'] = 0},
+		Roupa = {Tier = 256,Shirt = 0,Pants = 0},
+		Cor = { 
+			Nome = 	  {Letra = {136, 8, 8},      		  Borda = {255, 255, 255} },
+			Patente = {Letra = {255, 192, 203},        	  Borda = {255, 255, 255}},
+			Team =    {Letra = {255, 255, 255},  	 	  Borda = {255, 192, 203}},
+		},
+	},----------------------------------- Gang ---------------------------------------------
+
+
+		[0] = {   -- [Dono ID:239558369 ] slot 15 (HP AUMENTADO) 110195232 vendendo sem falar cmg
+		Nome = 'Heiwa',
+		Dono = 9774128883,
+		Vida = 2000,
+		Itens = {['SocoEletrico'] = 0,['TacoLucille'] = {255,254,100},['CrowDash'] = 0,['FireKick'] = 0,['DoubleJump'] = 255,['Raio'] = {255, 254, 100},['YinYang'] = 0,['SusanooSlap'] = 0,['Rinnegan_Push'] = {Size = 65,Color = {255,0,0},Button = 'R'},['Hinokami_1'] = 0,['CorteDiabolico'] = 0,['YinColateral'] = 0,['MinatoKunai'] = 0},
+		Roupa = {Tier = 95,Shirt = 0,Pants = 0},
+		Cor = {
+			Nome = 	  {Letra = {0, 0, 0},Borda = {255, 255, 255}},
+			Patente = {Letra = {0, 0, 0},Borda = {255, 255, 255}},
+			Team =    {Letra = {0, 0, 0},Borda = {255,255,0}},
 		},
 	},----------------------------------- Gang ---------------------------------------------
 
