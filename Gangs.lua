@@ -1760,7 +1760,7 @@ local Gangs = {
 		Nome = "Anbu",
 		Dono = 5347519350,
 		Vida = 1000,
-		Itens = {['SwordSlash'] = 0,['ImpulsoSombrio'] = 0,['Raio'] = 0,['Hinokami'] = 0,['DoubleJump'] = 0,['Rinnegan_Push'] = {Size = 65,Color = {255,0,0},['YinColateral'] = 0},
+		Itens = {['SwordSlash'] = 0,['ImpulsoSombrio'] = 0,['Raio'] = 0,['Hinokami'] = 0,['DoubleJump'] = 0,['Rinnegan_Push'] = {Size = 65,Color = {255,0,0}},['YinColateral'] = 0},
 		Roupa = {Tier = 256,Shirt = 0,Pants = 0},
 		Cor = { 
 			Nome = 	  {Letra = {136, 8, 8},      		  Borda = {255, 255, 255} },
