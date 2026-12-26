@@ -1763,9 +1763,9 @@ local Gangs = {
 		Itens = {['SwordSlash'] = 0,['ImpulsoSombrio'] = 0,['Raio'] = 0,['Hinokami_1'] = 0,['DoubleJump'] = 0,['Rinnegan_Push'] = {Size = 65,Color = {255,0,0}},['YinColateral'] = 0},
 		Roupa = {Tier = 256,Shirt = 0,Pants = 0},
 		Cor = { 
-			Nome = 	  {Letra = {136, 8, 8},      		  Borda = {255, 255, 255} },
-			Patente = {Letra = {255, 192, 203},        	  Borda = {255, 255, 255}},
-			Team =    {Letra = {255, 255, 255},  	 	  Borda = {255, 192, 203}},
+			Nome = 	  {Letra = {136, 8, 8},      		  Borda = {114, 47, 55} },
+			Patente = {Letra = {255, 192, 203},        	  Borda = {114, 47, 55}},
+			Team =    {Letra = {255, 255, 255},  	 	  Borda = {114, 47, 55}},
 		},
 	},----------------------------------- Gang ---------------------------------------------
 
